@@ -16,6 +16,8 @@ You will see a list of language files, such as `english.js`. (`.js` refers to th
 
 Press the `+` button, above the file list. (The hover-over text will say `Create a new file here`.
 
+You'll want to name your file for the language you are submitting. If you are submitting phrases in Seitanese, for example, choose this as the name for the file: `seitanese.js`. Remember to end it with the `.js` file extension.
+
 ## Populate that file with phrases
 
 Copy and paste this into the blank file, to use as your template:
